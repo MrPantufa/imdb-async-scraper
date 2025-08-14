@@ -155,3 +155,4 @@ if __name__ == "__main__":
     args = p.parse_args()
 
     asyncio.run(main_async(args.limit, args.concurrency, args.out))
+# nota: ajuste mínimo para abrir PR
